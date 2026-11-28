@@ -1,0 +1,214 @@
+# SPDX-FileCopyrightText: 2024-2026 The LibreMobileOS Foundation
+# SPDX-License-Identifier: Apache-2.0
+
+version = 1
+SPDX-PackageName = "LMOSystemUIClock"
+SPDX-PackageSupplier = "The LibreMobileOS Foundation"
+SPDX-PackageDownloadLocation = "https://git.libremobileos.com/LMODroid/platform_packages_apps_LMOSystemUIClock"
+
+# The SF Pro font is a pre-existing proprietary Apple font and is not covered by the OFL
+# annotations below.
+
+[[annotations]]
+path = "res/font/bodonimoda.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/caveat.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/courierprime.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2015 The Courier Prime Project Authors (https://github.com/quoteunquoteapps/CourierPrime)."
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/doto.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2024-2024 The Doto Project Authors (https://github.com/oliverlalan/Doto)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/rubikiso.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2020 The Rubik Filtered Project Authors (https://github.com/NaN-xyz/Rubik-Filtered)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/majormonodisplay.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2018 The Major Mono Project Authors (https://github.com/googlefonts/majormono)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/manrope.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2019 The Manrope Project Authors (https://github.com/sharanda/manrope)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/oxanium.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2019 The Oxanium Project Authors (https://github.com/sevmeyer/oxanium)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/rubikbeastly.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2020 The Rubik Filtered Project Authors (https://github.com/NaN-xyz/Rubik-Filtered)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/rubikdoodleshadow.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2020 The Rubik Filtered Project Authors (https://github.com/NaN-xyz/Rubik-Filtered)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/rubikgemstones.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2020 The Rubik Filtered Project Authors (https://github.com/NaN-xyz/Rubik-Filtered)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/rubikglitch.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2020 The Rubik Filtered Project Authors (https://github.com/NaN-xyz/Rubik-Filtered)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/rubikmarkerhatch.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2020 The Rubik Filtered Project Authors (https://github.com/NaN-xyz/Rubik-Filtered)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/rubikscribble.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2020 The Rubik Filtered Project Authors (https://github.com/NaN-xyz/Rubik-Filtered)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/rubikwetpaint.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2020 The Rubik Filtered Project Authors (https://github.com/NaN-xyz/Rubik-Filtered)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/monofett.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2010 The Monofett Project Authors (https://github.com/googlefonts/monofett), with Reserved Font Name Monofett."
+SPDX-License-Identifier = "OFL-1.1-RFN"
+
+[[annotations]]
+path = "res/font/vt323.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2011, The VT323 Project Authors (peter.hull@oikoi.com)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/gasoekone.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2022 The Gasoek Project Authors (https://github.com/JAMO-TYPEFACE/Gasoek)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/sairastencilone.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2019 The Saira Stencil Project Authors (https://github.com/Omnibus-Type/Saira)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/rubikbubbles.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2020 The Rubik Filtered Project Authors (https://github.com/NaN-xyz/Rubik-Filtered)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/rubikvinyl.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2020 The Rubik Filtered Project Authors (https://github.com/NaN-xyz/Rubik-Filtered)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/syne.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2019 The Syne Project Authors (https://gitlab.com/bonjour-monde/fonderie/syne-typeface)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/bricolagegrotesque.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/synemono.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2019 The Syne Project Authors (https://gitlab.com/bonjour-monde/fonderie/syne-typeface)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/micro5.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2023 The Soft Type Project Authors (https://github.com/scfried/soft-type-micro)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/bevan.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2016 The Bevan Project Authors (https://github.com/googlefonts/BevanFont)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/handjet.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2018 The Handjet Project Authors (https://github.com/rosettatype/Handjet/)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/jersey20.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2023 The Soft Type Project Authors (https://github.com/scfried/soft-type-jersey)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/blackopsone.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2022 The PinyonScript Project Authors (https://github.com/SorkinType/Black-Ops)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/rubikmoonrocks.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2020 The Rubik Filtered Project Authors (https://github.com/NaN-xyz/Rubik-Filtered)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/rubikspraypaint.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2020 The Rubik Filtered Project Authors (https://github.com/NaN-xyz/Rubik-Filtered)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/grandstander.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2020 The Grandstander Project Authors (https://github.com/Etcetera-Type-Co/Grandstander)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/spacemono.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = "res/font/fjallaone.ttf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2012 The Fjalla Project Authors (https://github.com/SorkinType/FjallaOne)"
+SPDX-License-Identifier = "OFL-1.1"

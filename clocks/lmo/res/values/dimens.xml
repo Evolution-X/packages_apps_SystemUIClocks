@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2022 The Android Open Source Project
+    SPDX-FileCopyrightText: 2024-2026 The LibreMobileOS Foundation
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Clock font sizes (dp is intentional, to prevent any further scaling) -->
+    <dimen name="lmo_large_clock_text_size">150dp</dimen>
+    <dimen name="lmo_small_clock_text_size">86dp</dimen>
+
+    <!-- Default line spacing multiplier between hours and minutes of the keyguard clock -->
+    <item name="lmo_keyguard_clock_line_spacing_scale" type="dimen" format="float">.7</item>
+    <!-- Burmese line spacing multiplier between hours and minutes of the keyguard clock -->
+    <item name="lmo_keyguard_clock_line_spacing_scale_burmese" type="dimen" format="float">1</item>
+
+    <!-- Per-font multipliers tuned for a consistent gap between the hour and minute lines -->
+    <!-- Manrope -->
+    <item name="keyguard_clock_line_spacing_scale_manrope" type="dimen" format="float">0.62</item>
+    <!-- SF Pro -->
+    <item name="keyguard_clock_line_spacing_scale_sfpro" type="dimen" format="float">0.70</item>
+    <!-- Oxanium -->
+    <item name="keyguard_clock_line_spacing_scale_oxanium" type="dimen" format="float">0.79</item>
+    <!-- Bodoni Moda -->
+    <item name="keyguard_clock_line_spacing_scale_bodonimoda" type="dimen" format="float">0.60</item>
+    <!-- Doto -->
+    <item name="keyguard_clock_line_spacing_scale_doto" type="dimen" format="float">0.66</item>
+    <!-- Caveat -->
+    <item name="keyguard_clock_line_spacing_scale_caveat" type="dimen" format="float">0.56</item>
+    <!-- Courier Prime -->
+    <item name="keyguard_clock_line_spacing_scale_courierprime" type="dimen" format="float">0.63</item>
+    <!-- Rubik Doodle Shadow -->
+    <item name="keyguard_clock_line_spacing_scale_rubikdoodleshadow" type="dimen" format="float">0.74</item>
+    <!-- Rubik Beastly -->
+    <item name="keyguard_clock_line_spacing_scale_rubikbeastly" type="dimen" format="float">0.97</item>
+    <!-- Rubik Scribble -->
+    <item name="keyguard_clock_line_spacing_scale_rubikscribble" type="dimen" format="float">0.73</item>
+    <!-- Rubik Marker Hatch -->
+    <item name="keyguard_clock_line_spacing_scale_rubikmarkerhatch" type="dimen" format="float">0.71</item>
+    <!-- Rubik Gemstones -->
+    <item name="keyguard_clock_line_spacing_scale_rubikgemstones" type="dimen" format="float">0.71</item>
+    <!-- Major Mono Display -->
+    <item name="keyguard_clock_line_spacing_scale_majormonodisplay" type="dimen" format="float">0.83</item>
+    <!-- Rubik Iso -->
+    <item name="keyguard_clock_line_spacing_scale_rubikiso" type="dimen" format="float">0.73</item>
+    <!-- Rubik Glitch -->
+    <item name="keyguard_clock_line_spacing_scale_rubikglitch" type="dimen" format="float">0.70</item>
+    <!-- Rubik Wet Paint -->
+    <item name="keyguard_clock_line_spacing_scale_rubikwetpaint" type="dimen" format="float">0.94</item>
+    <!-- Monofett -->
+    <item name="keyguard_clock_line_spacing_scale_monofett" type="dimen" format="float">0.68</item>
+    <!-- VT323 -->
+    <item name="keyguard_clock_line_spacing_scale_vt323" type="dimen" format="float">0.66</item>
+    <!-- Gasoek One -->
+    <item name="keyguard_clock_line_spacing_scale_gasoekone" type="dimen" format="float">0.62</item>
+    <!-- Saira Stencil One -->
+    <item name="keyguard_clock_line_spacing_scale_sairastencilone" type="dimen" format="float">0.51</item>
+    <!-- Rubik Bubbles -->
+    <item name="keyguard_clock_line_spacing_scale_rubikbubbles" type="dimen" format="float">0.73</item>
+    <!-- Rubik Vinyl -->
+    <item name="keyguard_clock_line_spacing_scale_rubikvinyl" type="dimen" format="float">0.81</item>
+    <!-- Syne -->
+    <item name="keyguard_clock_line_spacing_scale_syne" type="dimen" format="float">0.77</item>
+    <!-- Bricolage Grotesque -->
+    <item name="keyguard_clock_line_spacing_scale_bricolagegrotesque" type="dimen" format="float">0.66</item>
+    <!-- Syne Mono -->
+    <item name="keyguard_clock_line_spacing_scale_synemono" type="dimen" format="float">0.64</item>
+    <!-- Micro 5 -->
+    <item name="keyguard_clock_line_spacing_scale_micro5" type="dimen" format="float">0.55</item>
+    <!-- Bevan -->
+    <item name="keyguard_clock_line_spacing_scale_bevan" type="dimen" format="float">0.49</item>
+    <!-- Handjet -->
+    <item name="keyguard_clock_line_spacing_scale_handjet" type="dimen" format="float">0.67</item>
+    <!-- Jersey 20 -->
+    <item name="keyguard_clock_line_spacing_scale_jersey20" type="dimen" format="float">0.69</item>
+    <!-- Black Ops One -->
+    <item name="keyguard_clock_line_spacing_scale_blackopsone" type="dimen" format="float">0.60</item>
+    <!-- Rubik Moonrocks -->
+    <item name="keyguard_clock_line_spacing_scale_rubikmoonrocks" type="dimen" format="float">0.70</item>
+    <!-- Rubik Spray Paint -->
+    <item name="keyguard_clock_line_spacing_scale_rubikspraypaint" type="dimen" format="float">0.75</item>
+    <!-- Grandstander -->
+    <item name="keyguard_clock_line_spacing_scale_grandstander" type="dimen" format="float">0.80</item>
+    <!-- Space Mono -->
+    <item name="keyguard_clock_line_spacing_scale_spacemono" type="dimen" format="float">0.56</item>
+    <!-- Fjalla One -->
+    <item name="keyguard_clock_line_spacing_scale_fjallaone" type="dimen" format="float">0.75</item>
+</resources>

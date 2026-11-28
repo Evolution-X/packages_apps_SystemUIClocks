@@ -141,8 +141,15 @@ android_app {
     name: "SystemUIClocks-Words",
     defaults: ["FundamentalClocksAppDefaults"],
     manifest: "clocks/words/AndroidManifest.xml",
-    srcs: ["clocks/words/src/**/*.kt"],
-    resource_dirs: ["clocks/words/res"],
+    // Also hosts the LMO clocks (clocks/lmo) as a second plugin service, see the manifest.
+    srcs: [
+        "clocks/words/src/**/*.kt",
+        "clocks/lmo/src/**/*.kt",
+    ],
+    resource_dirs: [
+        "clocks/words/res",
+        "clocks/lmo/res",
+    ],
     asset_dirs: ["clocks/words/assets"],
     // The face layout is composable; a direct compose dependency turns the compiler plugin on.
     static_libs: [

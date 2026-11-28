@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2023 The Android Open Source Project
+    SPDX-FileCopyrightText: 2024-2025 The LibreMobileOS Foundation
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_name">LMOSystemUIClock</string>
+
+    <!-- LMO Clocks list -->
+    <!-- Manrope Clock -->
+    <string name="clock_manrope_name">Manrope</string>
+    <string name="clock_manrope_description">Geometric rounded sans-serif</string>
+
+    <!-- SF Pro Clock -->
+    <string name="clock_sfpro_name">SF Pro Rounded</string>
+    <string name="clock_sfpro_description">Modern rounded sans-serif with clean aesthetics</string>
+
+    <!-- Oxanium Clock -->
+    <string name="clock_oxanium_name">Oxanium</string>
+    <string name="clock_oxanium_description">Angular futuristic display</string>
+
+    <!-- Bodoni Moda Clock -->
+    <string name="clock_bodonimoda_name">Bodoni Moda</string>
+    <string name="clock_bodonimoda_description">High-contrast serif display</string>
+
+    <!-- Doto Clock -->
+    <string name="clock_doto_name">Doto</string>
+    <string name="clock_doto_description">Dot-matrix display</string>
+
+    <!-- Caveat Clock -->
+    <string name="clock_caveat_name">Caveat</string>
+    <string name="clock_caveat_description">Handwritten script</string>
+
+    <!-- Courier Prime Clock -->
+    <string name="clock_courierprime_name">Courier Prime</string>
+    <string name="clock_courierprime_description">Typewriter monospace</string>
+
+    <!-- Rubik Doodle Shadow Clock -->
+    <string name="clock_rubik_doodle_shadow_name">Rubik Doodle Shadow</string>
+    <string name="clock_rubik_doodle_shadow_description">Outlined doodle with shadow</string>
+
+    <!-- Rubik Beastly Clock -->
+    <string name="clock_rubik_beastly_name">Rubik Beastly</string>
+    <string name="clock_rubik_beastly_description">Spiky horror display</string>
+
+    <!-- Rubik Scribble Clock -->
+    <string name="clock_rubik_scribble_name">Rubik Scribble</string>
+    <string name="clock_rubik_scribble_description">Sketchy scribble outline</string>
+
+    <!-- Rubik Marker Hatch Clock -->
+    <string name="clock_rubik_marker_hatch_name">Rubik Marker Hatch</string>
+    <string name="clock_rubik_marker_hatch_description">Bold hatch texture</string>
+
+    <!-- Rubik Gemstones Clock -->
+    <string name="clock_rubik_gemstones_name">Rubik Gemstones</string>
+    <string name="clock_rubik_gemstones_description">Gemstone texture</string>
+
+    <!-- Major Mono Display Clock -->
+    <string name="clock_majormonodisplay_name">Major Mono Display</string>
+    <string name="clock_majormonodisplay_description">Geometric monospaced display</string>
+
+    <!-- Rubik Iso Clock -->
+    <string name="clock_rubikiso_name">Rubik Iso</string>
+    <string name="clock_rubikiso_description">Isometric line texture</string>
+
+    <!-- Rubik Glitch Clock -->
+    <string name="clock_rubik_glitch_name">Rubik Glitch</string>
+    <string name="clock_rubik_glitch_description">Distorted glitch-effect lettering</string>
+
+    <!-- Rubik Wet Paint Clock -->
+    <string name="clock_rubik_wet_paint_name">Rubik Wet Paint</string>
+    <string name="clock_rubik_wet_paint_description">Dripping wet-paint lettering</string>
+
+    <!-- Monofett Clock -->
+    <string name="clock_monofett_name">Monofett</string>
+    <string name="clock_monofett_description">Ultra-bold novelty monospace</string>
+
+    <!-- VT323 Clock -->
+    <string name="clock_vt323_name">VT323</string>
+    <string name="clock_vt323_description">Retro terminal monospace</string>
+
+    <!-- Gasoek One Clock -->
+    <string name="clock_gasoekone_name">Gasoek One</string>
+    <string name="clock_gasoekone_description">Heavy quirky display</string>
+
+    <!-- Saira Stencil One Clock -->
+    <string name="clock_sairastencilone_name">Saira Stencil One</string>
+    <string name="clock_sairastencilone_description">Bold stencil display</string>
+
+    <!-- Rubik Bubbles Clock -->
+    <string name="clock_rubik_bubbles_name">Rubik Bubbles</string>
+    <string name="clock_rubik_bubbles_description">Rounded bubbly lettering</string>
+
+    <!-- Rubik Vinyl Clock -->
+    <string name="clock_rubik_vinyl_name">Rubik Vinyl</string>
+    <string name="clock_rubik_vinyl_description">Concentric vinyl-groove texture</string>
+
+    <!-- Syne Clock -->
+    <string name="clock_syne_name">Syne</string>
+    <string name="clock_syne_description">Wide funky display</string>
+
+    <!-- Bricolage Grotesque Clock -->
+    <string name="clock_bricolagegrotesque_name">Bricolage Grotesque</string>
+    <string name="clock_bricolagegrotesque_description">Expressive display sans</string>
+
+    <!-- Syne Mono Clock -->
+    <string name="clock_synemono_name">Syne Mono</string>
+    <string name="clock_synemono_description">Quirky monospace</string>
+
+    <!-- Micro 5 Clock -->
+    <string name="clock_micro5_name">Micro 5</string>
+    <string name="clock_micro5_description">Compact LED pixel</string>
+
+    <!-- Bevan Clock -->
+    <string name="clock_bevan_name">Bevan</string>
+    <string name="clock_bevan_description">Heavy slab serif</string>
+
+    <!-- Handjet Clock -->
+    <string name="clock_handjet_name">Handjet</string>
+    <string name="clock_handjet_description">Variable pixel-grid display</string>
+
+    <!-- Jersey 20 Clock -->
+    <string name="clock_jersey20_name">Jersey 20</string>
+    <string name="clock_jersey20_description">Chunky sports-jersey pixel</string>
+
+    <!-- Black Ops One Clock -->
+    <string name="clock_blackopsone_name">Black Ops One</string>
+    <string name="clock_blackopsone_description">Rough military stencil</string>
+
+    <!-- Rubik Moonrocks Clock -->
+    <string name="clock_rubik_moonrocks_name">Rubik Moonrocks</string>
+    <string name="clock_rubik_moonrocks_description">Cratered moon-rock texture</string>
+
+    <!-- Rubik Spray Paint Clock -->
+    <string name="clock_rubik_spray_paint_name">Rubik Spray Paint</string>
+    <string name="clock_rubik_spray_paint_description">Spray-painted stencil texture</string>
+
+    <!-- Grandstander Clock -->
+    <string name="clock_grandstander_name">Grandstander</string>
+    <string name="clock_grandstander_description">Playful rounded display</string>
+
+    <!-- Space Mono Clock -->
+    <string name="clock_spacemono_name">Space Mono</string>
+    <string name="clock_spacemono_description">Quirky retro-tech monospace</string>
+
+    <!-- Fjalla One Clock -->
+    <string name="clock_fjallaone_name">Fjalla One</string>
+    <string name="clock_fjallaone_description">Tall condensed poster sans</string>
+
+    <!-- Skeleton string format for displaying the time in 12-hour format. -->
+    <string name="clock_12hr_format">hm</string>
+
+    <!-- Skeleton string format for displaying the time in 24-hour format. -->
+    <string name="clock_24hr_format">Hm</string>
+</resources>

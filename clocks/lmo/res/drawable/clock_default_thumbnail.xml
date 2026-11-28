@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2024-2026 The LibreMobileOS Foundation
+    SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF5F6368"
+        android:strokeWidth="4"
+        android:pathData="M48,10 C27,10 10,27 10,48 C10,69 27,86 48,86 C69,86 86,69 86,48 C86,27 69,10 48,10 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF5F6368"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M48,28 L48,48 L62,56" />
+</vector>
