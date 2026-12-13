@@ -252,6 +252,23 @@ constructor(
             }
         }
 
+        if (isSingleLineInternal && lastUnconstrainedTextSize != Float.MAX_VALUE) {
+            // Wide fonts make the small clock take most of the screen width, which pushes the
+            // date and weather next to it off screen. Shrink it to a fraction of the display
+            // width, measured against the widest time so the size does not change every minute.
+            val maxWidth = resources.displayMetrics.widthPixels * SMALL_CLOCK_MAX_WIDTH_FRACTION
+            val measurePaint = Paint(paint).apply { textSize = lastUnconstrainedTextSize }
+            val widestTime = SMALL_CLOCK_REFERENCE_TIMES.maxOf { measurePaint.measureText(it) }
+            val size =
+                if (widestTime > maxWidth) {
+                    lastUnconstrainedTextSize * maxWidth / widestTime
+                } else {
+                    lastUnconstrainedTextSize
+                }
+            // Call straight into TextView.setTextSize to avoid setting lastUnconstrainedTextSize.
+            super.setTextSize(COMPLEX_UNIT_PX, size)
+        }
+
         super.onMeasure(widthMeasureSpec, heightMeasureSpec)
         textAnimator?.let { animator -> animator.updateLayout(layout, textSize) }
             ?: run {
@@ -628,6 +645,11 @@ constructor(
         private const val CHARGE_ANIM_DURATION_PHASE_1: Long = 1000
         private const val COLOR_ANIM_DURATION: Long = 400
         private const val NUM_CLOCK_FONT_ANIMATION_STEPS = 30
+
+        // Largest share of the display width the small clock may take, leaving room for the
+        // date and weather next to it.
+        private const val SMALL_CLOCK_MAX_WIDTH_FRACTION = 0.45f
+        private val SMALL_CLOCK_REFERENCE_TIMES = listOf("00:00", "88:88", "22:22")
 
         fun getSmallClockView(context: Context, clockId: String): AnimatableClockView {
             return AnimatableClockView(context).apply {
