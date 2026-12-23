@@ -48,8 +48,6 @@ class ComposedDigitalLayerController(
             "InflateClockViewSmall" -> InflateClockSmallView(ctx, assets, messageBuffer)
             "NumberOverlap" -> NumberOverlapClockView(ctx, assets, dozeState, messageBuffer)
             "NumberOverlapSmall" -> NumberOverlapSmallClockView(ctx, assets, dozeState, messageBuffer)
-            "WeatherClock" -> WeatherDigitalClockViewLarge(ctx, assets, messageBuffer)
-            "WeatherClockSmall" -> WeatherDigitalClockViewSmall(ctx, assets, messageBuffer)
             else ->
                 CustomClockFaces.createView(layer.customizedView, ctx, assets, messageBuffer)
                     ?: throw IllegalArgumentException("Unrecognized customizedView: ${layer.customizedView}")

@@ -123,11 +123,7 @@ class SimpleClockFaceController(
             )
 
         layout =
-            if (faceView is WeatherDigitalClockViewLarge) {
-                WeatherClockFaceLayoutLarge(faceView, assets, ctx)
-            } else {
-                CustomClockFaces.createLayout(faceView, assets, ctx, isLargeClock) ?: defaultLayout(faceView)
-            }
+            CustomClockFaces.createLayout(faceView, assets, ctx, isLargeClock) ?: defaultLayout(faceView)
     }
 
     private fun defaultLayout(faceView: View): ClockFaceLayout {

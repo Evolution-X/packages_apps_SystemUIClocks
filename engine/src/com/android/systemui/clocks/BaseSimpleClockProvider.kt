@@ -17,16 +17,19 @@ import android.graphics.drawable.Drawable
 import com.android.systemui.customization.clocks.ClockLogger
 import com.android.systemui.log.core.Logger
 import com.android.systemui.log.core.MessageBuffer
+import com.android.systemui.plugins.keyguard.ui.clocks.ClockAssets
 import com.android.systemui.plugins.keyguard.ui.clocks.ClockController
 import com.android.systemui.plugins.keyguard.ui.clocks.ClockMessageBuffers
 import com.android.systemui.plugins.keyguard.ui.clocks.ClockMetadata
 import com.android.systemui.plugins.keyguard.ui.clocks.ClockPickerConfig
+import com.android.systemui.plugins.keyguard.ui.clocks.ClockProviderEventListener
 import com.android.systemui.plugins.keyguard.ui.clocks.ClockProviderPlugin
 import com.android.systemui.plugins.keyguard.ui.clocks.ClockSettings
 import com.google.gson.Gson
 import com.google.gson.GsonBuilder
 import com.google.gson.JsonParseException
 import java.io.FileNotFoundException
+import java.util.concurrent.Executor
 
 /**
  * [ClockProviderPlugin] serving the JSON designs under `assets/clocks/`. With [lazilyLoadClocks]
@@ -51,7 +54,11 @@ abstract class BaseSimpleClockProvider(
         this.pluginCtx = pluginCtx
     }
 
-    override fun initialize(buffers: ClockMessageBuffers?) {
+    override fun initialize(
+        bgExecutor: Executor,
+        buffers: ClockMessageBuffers?,
+        eventListener: ClockProviderEventListener,
+    ) {
         messageBuffers = buffers
         val buffer = buffers?.infraMessageBuffer ?: ClockLogger.DEFAULT_MESSAGE_BUFFER
         logger = Logger(buffer, TAG)
@@ -137,12 +144,16 @@ abstract class BaseSimpleClockProvider(
         return loadDesign(buildGson(), "$id.json")
     }
 
-    override fun createClock(ctx: Context, settings: ClockSettings): ClockController {
+    override fun createClock(
+        ctx: Context,
+        settings: ClockSettings,
+        assets: ClockAssets?,
+    ): ClockController {
         val id = settings.clockId ?: throw IllegalArgumentException("settings.clockId not specified")
         if (isBlocked(id)) throw IllegalArgumentException("$id not supported by $TAG")
         val design = tryGetDesign(id) ?: throw IllegalArgumentException("$id could not be loaded by $TAG")
 
-        val loader = assets.copy(hostCtx = ctx)
+        val loader = this.assets.copy(hostCtx = ctx)
         loader.setSeedColor(settings.seedColor, design.colorPalette)
         return SimpleClockController(pluginCtx, loader, design, messageBuffers)
     }

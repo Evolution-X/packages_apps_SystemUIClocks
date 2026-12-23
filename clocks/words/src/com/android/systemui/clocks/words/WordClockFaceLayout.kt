@@ -69,19 +69,24 @@ class WordClockFaceLayoutLarge(
     override val elements: List<BaseLockscreenElement> by lazy { listOf(LargeWordsElement(), LargeWordRegionElement()) }
 
     private inner class LargeWordsElement : MovableLockscreenElement {
-        override val key = LockscreenElementKeys.Clock.Large
+        // Read lazily, R8 can otherwise treat the key as null.
+        override val key
+            get() = LockscreenElementKeys.Clock.Large
+
         override val context: Context = view.context
         override val source = ElementSource.DYNAMIC
 
         @Composable
         override fun LockscreenScope<MovableElementContentScope>.LockscreenElement() {
-            DefaultClockFaceLayout.ClockView(view, Modifier.wrapContentSize().burnInAware(isClock = true))
+            DefaultClockFaceLayout.clockView(view, Modifier.wrapContentSize().burnInAware(isClock = true))
         }
     }
 
     /** The words, then the date / weather row and the smartspace cards. */
     private inner class LargeWordRegionElement : LockscreenElement {
-        override val key: ElementKey = LockscreenElementKeys.Region.Clock.Large
+        override val key: ElementKey
+            get() = LockscreenElementKeys.Region.Clock.Large
+
         override val context: Context = view.context
         override val source = ElementSource.DYNAMIC
 
