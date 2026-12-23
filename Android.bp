@@ -73,69 +73,6 @@ java_defaults {
     },
 }
 
-android_app {
-    name: "SystemUIClocks-BigNum",
-    defaults: ["FundamentalClocksAppDefaults"],
-    manifest: "clocks/bignum/AndroidManifest.xml",
-    srcs: ["clocks/bignum/src/**/*.kt"],
-    resource_dirs: ["clocks/bignum/res"],
-    asset_dirs: ["clocks/bignum/assets"],
-}
-
-android_app {
-    name: "SystemUIClocks-Calligraphy",
-    defaults: ["FundamentalClocksAppDefaults"],
-    manifest: "clocks/calligraphy/AndroidManifest.xml",
-    srcs: ["clocks/calligraphy/src/**/*.kt"],
-    resource_dirs: ["clocks/calligraphy/res"],
-    asset_dirs: ["clocks/calligraphy/assets"],
-}
-
-android_app {
-    name: "SystemUIClocks-Growth",
-    defaults: ["FundamentalClocksAppDefaults"],
-    manifest: "clocks/growth/AndroidManifest.xml",
-    srcs: ["clocks/growth/src/**/*.kt"],
-    resource_dirs: ["clocks/growth/res"],
-    asset_dirs: ["clocks/growth/assets"],
-}
-
-android_app {
-    name: "SystemUIClocks-Inflate",
-    defaults: ["FundamentalClocksAppDefaults"],
-    manifest: "clocks/inflate/AndroidManifest.xml",
-    srcs: ["clocks/inflate/src/**/*.kt"],
-    resource_dirs: ["clocks/inflate/res"],
-    asset_dirs: ["clocks/inflate/assets"],
-}
-
-android_app {
-    name: "SystemUIClocks-Metro",
-    defaults: ["FundamentalClocksAppDefaults"],
-    manifest: "clocks/metro/AndroidManifest.xml",
-    srcs: ["clocks/metro/src/**/*.kt"],
-    resource_dirs: ["clocks/metro/res"],
-    asset_dirs: ["clocks/metro/assets"],
-}
-
-android_app {
-    name: "SystemUIClocks-NumOverlap",
-    defaults: ["FundamentalClocksAppDefaults"],
-    manifest: "clocks/numoverlap/AndroidManifest.xml",
-    srcs: ["clocks/numoverlap/src/**/*.kt"],
-    resource_dirs: ["clocks/numoverlap/res"],
-    asset_dirs: ["clocks/numoverlap/assets"],
-}
-
-android_app {
-    name: "SystemUIClocks-Weather",
-    defaults: ["FundamentalClocksAppDefaults"],
-    manifest: "clocks/weather/AndroidManifest.xml",
-    srcs: ["clocks/weather/src/**/*.kt"],
-    resource_dirs: ["clocks/weather/res"],
-    asset_dirs: ["clocks/weather/assets"],
-}
-
 // FundamentalOS: the time spelled out ("It's / Five / Sixteen"), top-start of the lockscreen.
 android_app {
     name: "SystemUIClocks-Words",
