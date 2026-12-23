@@ -64,12 +64,14 @@ java_defaults {
     system_ext_specific: true,
     privileged: true,
     certificate: "platform",
-    // Dex shrinking only: the artwork is referenced by name from the JSON designs (via
+    // No resource shrinking: the artwork is referenced by name from the JSON designs (via
     // Resources.getIdentifier), which the resource shrinker cannot see.
     optimize: {
         enabled: true,
+        optimize: true,
         shrink_resources: false,
         proguard_flags_files: ["proguard.flags"],
+        included_proguard_flags_files: [":sysui_proguard_common_and_kotlin"],
     },
 }
 
